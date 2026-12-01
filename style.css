@@ -1,140 +1,43 @@
-/* Estilos gerais do site */
-* {
-    box-sizing: border-box;
-}
-
+/* Estilo gerais do site */
 body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
     margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f6f8;
-    color: #263238;
-    line-height: 1.6;
 }
-
 header {
-    background-color: #174a6e;
+    background-color: #245477;
     color: white;
     text-align: center;
-    padding: 32px 16px;
+    padding: 20px;
 }
-
-header h1 {
-    margin: 0 0 8px;
-}
-
-header p {
-    margin: 0;
-}
-
+header h1 { margin: 0; }
 nav {
-    background-color: #103750;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 8px;
+    background-color: #dddddd;
+    text-align: center;
     padding: 12px;
 }
-
 nav a {
-    color: white;
+    color: #222;
     text-decoration: none;
-    padding: 8px 12px;
-    border-radius: 4px;
+    margin: 0 10px;
 }
-
-nav a:hover,
-nav a:focus,
-nav a[aria-current="page"] {
-    background-color: #2879a8;
-    outline: none;
-}
-
+nav a:hover { text-decoration: underline; }
 main {
-    width: 90%;
-    max-width: 1000px;
-    margin: 28px auto;
-}
-
-section {
     background-color: white;
-    padding: 22px;
-    margin-bottom: 20px;
-    border-radius: 8px;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
 }
-
-h2 {
-    color: #174a6e;
-    margin-top: 0;
-}
-
-h3 {
-    color: #24658c;
-}
-
-.cartoes {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-}
-
-.cartao {
-    flex: 1 1 230px;
-    background-color: #f4f8fa;
-    border: 1px solid #dce5ea;
-    border-radius: 6px;
-    padding: 16px;
-}
-
-.cartao h3 {
-    margin-top: 0;
-}
-
-a {
-    color: #155d86;
-}
-
-.cartao a {
-    font-weight: bold;
-}
-
-.destaque {
-    border-left: 5px solid #2879a8;
-}
-
-.aviso {
-    background-color: #eaf3f8;
-    border-left: 5px solid #2879a8;
-}
-
+h2 { color: #245477; }
+p, li { line-height: 1.6; }
 footer {
-    background-color: #103750;
-    color: white;
+    background-color: #dddddd;
     text-align: center;
-    padding: 16px;
-    margin-top: 32px;
+    padding: 12px;
+    margin-top: 20px;
 }
-
-footer p {
-    margin: 0;
-}
-
 @media (max-width: 600px) {
-    header {
-        padding: 24px 12px;
-    }
-
-    nav {
-        flex-direction: column;
-        align-items: stretch;
-        text-align: center;
-    }
-
-    main {
-        width: 94%;
-        margin: 18px auto;
-    }
-
-    section {
-        padding: 17px;
-    }
+    nav a { display: inline-block; margin: 5px; }
+    main { margin: 10px; }
 }
